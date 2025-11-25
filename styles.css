@@ -287,70 +287,70 @@ footer {
     }
 
     .hero-section {
-        background-attachment: scroll; /* Melhorar performance em mobile */
-        height: 100vh; /* Garantir altura total */
+        background-attachment: scroll; 
+        height: 100vh;
     }
     .hero-overlay {
         padding: 2rem 1rem;
     }
+    
+    /* *** MUDANÇA: Redução de fonte *** */
     .hero-overlay h1 {
-        font-size: 2.5rem;
+        font-size: 2.2rem; /* <-- Reduzido de 2.5rem */
         line-height: 1.2;
     }
     .hero-overlay p {
-        font-size: 1.1rem;
+        font-size: 1.0rem; /* <-- Reduzido de 1.1rem */
         line-height: 1.5;
     }
     .btn-warning {
-        padding: 15px 40px; 
-        font-size: 1.1rem;
+        padding: 14px 35px; /* <-- Reduzido */
+        font-size: 1.0rem;  /* <-- Reduzido */
         width: 100%; 
         max-width: 300px;
     }
 
     .section-full-height {
-        padding-top: 6rem; /* Ajustar para navbar fixa */
+        padding-top: 6rem;
         padding-bottom: 4rem;
-        min-height: 100vh; /* Seções em tela cheia no celular */
+        min-height: 100vh;
         flex-direction: column;
         justify-content: center; 
     }
 
+    /* *** MUDANÇA: Redução de fonte *** */
     h2 {
-        font-size: 2.2rem;
-        margin-bottom: 2rem;
+        font-size: 2.0rem; /* <-- Reduzido de 2.2rem */
+        margin-bottom: 1.5rem; /* <-- Reduzido */
         text-align: center; 
     }
     p, li {
-        font-size: 1rem;
+        font-size: 0.95rem; /* <-- Reduzido de 1rem */
         max-width: none;
         padding: 0 10px;
     }
     .lead {
-        font-size: 1.1rem;
+        font-size: 1.0rem; /* <-- Reduzido de 1.1rem */
         max-width: none;
         text-align: center;
     }
 
     .lutas-gallery {
-        grid-template-columns: 1fr; /* Uma coluna */
-        gap: 20px;
+        grid-template-columns: 1fr;
+        gap: 15px; /* <-- Reduzido */
     }
-
-    /* =================================================== */
-    /* *** MUDANÇA: MOSTRAR APENAS 3 LUTAS NO CELULAR *** */
+ 
     .lutas-gallery .luta-card:nth-child(n+4) {
         display: none; /* Esconde do 4º card em diante */
     }
-    /* =================================================== */
 
     .luta-card {
         padding: 20px;
         border-radius: 10px;
-        min-height: 180px;
+        min-height: auto; /* <-- Altura automática */
     }
     .luta-card h4 {
-        font-size: 1.3rem;
+        font-size: 1.2rem; /* <-- Reduzido */
     }
 
     .quiz-container {
@@ -363,20 +363,22 @@ footer {
         text-align: center;
     }
     #result {
-        font-size: 1.1rem;
+        font-size: 1.0rem; /* <-- Reduzido */
         text-align: center;
     }
+    
+    /* *** MUDANÇA: Redução de fonte *** */
     .quiz-option-btn {
-        min-height: 70px;
-        font-size: 1rem;
-        padding: 15px 20px;
-        margin-bottom: 15px;
+        min-height: 60px; /* <-- Reduzido */
+        font-size: 0.95rem; /* <-- Reduzido de 1rem */
+        padding: 10px 15px; /* <-- Reduzido */
+        margin-bottom: 10px; /* <-- Reduzido */
         width: 100%;
     }
  
     #sobre img.img-fluid,
     #alimentar img.img-fluid {
-        display: none; /* Esconde as imagens */
+        display: none;
     }
 
     img.img-fluid {
@@ -386,7 +388,7 @@ footer {
 
     footer {
         padding: 20px 10px;
-        font-size: 0.9rem;
+        font-size: 0.85rem; /* <-- Reduzido */
     }
 }
 
@@ -394,28 +396,33 @@ footer {
    REGRAS EXTRAS PARA CELULARES BEM PEQUENOS
    ============================== */
 @media (max-width: 480px) {
+    
+    /* *** MUDANÇA: Redução de fonte *** */
     body {
-        font-size: 14px; 
+        font-size: 13px; /* <-- Reduzido de 14px */
     }
     .hero-overlay h1 {
-        font-size: 2rem;
+        font-size: 1.8rem; /* <-- Reduzido de 2rem */
     }
     .hero-overlay p {
-        font-size: 1rem;
+        font-size: 0.95rem; /* <-- Reduzido de 1rem */
     }
     h2 {
-        font-size: 1.8rem;
+        font-size: 1.6rem; /* <-- Reduzido de 1.8rem */
     }
     .btn-warning {
         padding: 12px 30px;
-        font-size: 1rem;
+        font-size: 0.95rem; /* <-- Reduzido de 1rem */
     }
     .luta-card {
         padding: 15px;
     }
+    .luta-card h4 {
+        font-size: 1.1rem; /* <-- Reduzido */
+    }
     .quiz-option-btn {
-        min-height: 60px;
-        font-size: 0.95rem;
+        min-height: 55px; /* <-- Reduzido */
+        font-size: 0.9rem; /* <-- Reduzido */
     }
 }
 
